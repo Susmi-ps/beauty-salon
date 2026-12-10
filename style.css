@@ -1,0 +1,496 @@
+*{
+    font-family: "Lora", serif;
+    margin: 0px;
+    padding:0px;
+}
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items: center; 
+    padding: 15px 3%;
+    background-color: #FAF5F0;   
+}
+.logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.imgnname {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.name{
+    font-size: 30px;
+    font-weight: 600;
+    color: #601D36;
+    letter-spacing: 3px;
+}
+.subname{
+   font-size: 20px;
+    font-weight: 500;
+    color: #601D36;
+    letter-spacing: 2px; 
+}
+.lists{
+    display:flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    }
+
+    .lists a {
+    text-decoration: none;
+    color: #321822;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.lists a:hover {
+    color: #601D36;
+}
+.button {
+    background-color: #601D36;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.button:hover {
+    background-color: #451326;
+}
+.herosection {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F2E6DE;
+    padding: 40px 3%;
+    gap: 40px;
+}
+.contents {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+.heroname {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #601D36;
+}
+.herosubname {
+    font-size: 64px;
+    font-weight: 500;
+    color: #321822;
+    max-width: 500px;
+}
+.heropara {
+    font-size: 18px;
+    font-weight: 400;
+    color: #49352E;
+    max-width: 450px;
+}
+.herosection img {
+    width: 45%;
+    height: 650px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.button {
+    text-decoration: none;
+    display: inline-block;
+}
+.highlights {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #FAF5F0;
+    padding: 40px 5%;
+    gap: 30px;
+    flex: 1;
+}
+.highlight{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.highlight i {
+    font-size: 36px;
+    color: #601D36;
+}
+
+.highlight h3 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #321822;
+    margin-bottom: 8px;
+}
+
+.highlight p {
+    font-size: 14px;
+    color: #49352E;
+    line-height: 1.5;
+}
+.aboutsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 40px 8%;
+    background-color: #FFFFFF;
+}
+.aboutsection img {
+    width: 60%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.aboutcontents {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+.aboutname {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #601D36;
+}
+.aboutheading {
+    font-size: 50px;
+    max-width: 450px;
+    font-weight: 500;
+    color: #321822;
+    line-height: 1.2;
+}
+.aboutpara {
+    font-size: 16px;
+    font-weight: 400;
+    color: #49352E;
+     line-height: 1.7;
+}
+.aboutbutton {
+    text-decoration: none;
+    color: #601D36;
+    border: 1px solid #601D36;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.aboutbutton:hover {
+    background-color: #601D36;
+    color: white;
+}
+.servicessection {
+    background-color: #804052;
+    color: white;
+    padding: 60px 5%;
+    text-align: center;
+}
+.servicename {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #FAF5F0;
+    margin-bottom: 15px;
+}
+
+.serviceheading {
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 45px;
+}
+.services {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.service {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+}
+.service i {
+    font-size: 40px;
+    color: white;
+}
+
+.service h3 {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.service p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #FAF5F0;
+    max-width: 220px;
+}
+.service i {
+    transition: transform 0.3s ease;
+}
+
+.service:hover i {
+    transform: translateY(-8px);
+}
+.gallerysection {
+    background-color: #FAF5F0;
+    padding: 80px 8%;
+    text-align: center;
+}
+.galleryname {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #601D36;
+    margin-bottom: 15px;
+}
+
+.galleryheading {
+    font-size: 42px;
+    font-weight: 500;
+    color: #321822;
+    margin-bottom: 15px;
+}
+
+.gallerypara {
+    font-size: 16px;
+    color: #49352E;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 200px 200px;
+    gap: 20px;
+}
+.hair {
+    grid-column: 1;
+    grid-row: 1 / 3;
+}
+
+.facial {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.nails {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.makeup {
+    grid-column: 3;
+    grid-row: 1 / 3;
+}
+.gallery > div {
+    overflow: hidden;
+    border-radius: 8px;
+}
+.gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+.gallery > div:hover img {
+    transform: scale(1.08);
+}
+.appointmentsection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 80px 8%;
+    background-color: #F2E6DE;
+}
+.appointmentcontents {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.appointmentname {
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    color: #601D36;
+}
+
+.appointmentheading {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #321822;
+    max-width: 400px;
+}
+
+.appointmentpara {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #49352E;
+    max-width: 450px;
+}
+.openinghours {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.openinghours i {
+    font-size: 32px;
+    color: #601D36;
+}
+
+.openinghours h3 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #321822;
+    margin-bottom: 8px;
+}
+
+.openinghours p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #49352E;
+}
+.appointmentform {
+    width: 45%;
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.appointmentform h3 {
+    font-size: 28px;
+    font-weight: 500;
+    color: #321822;
+    margin-bottom: 10px;
+}
+.appointmentform input,
+.appointmentform select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D8C9C3;
+    border-radius: 4px;
+    font-size: 15px;
+    background-color: white;
+    color: #49352E;
+}
+.datetime {
+    display: flex;
+    gap: 15px;
+}
+.appointmentform input:focus,
+.appointmentform select:focus {
+    outline: 1px solid #601D36;
+    border-color: #601D36;
+}
+.appointmentform .button {
+    width: 100%;
+    cursor: pointer;
+}
+.footer {
+    background-color: #321822;
+    color: #FAF5F0;
+    
+}
+
+.footercontents {
+    display: flex;padding: 40px 8%;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+
+
+.footerbrand h2 {
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.footerbrand h4 {
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.footerbrand p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #EAD8CE;
+    max-width: 300px;
+}
+.footerbrand p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #EAD8CE;
+    max-width: 300px;
+}
+.footercontact h3,
+.footersocial h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.footercontact p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: #EAD8CE;
+    margin-bottom: 15px;
+}
+
+.footercontact i {
+    width: 20px;
+    font-size: 16px;
+}
+.socialicons {
+    display: flex;
+    gap: 20px;
+}
+
+.socialicons i {
+    font-size: 24px;
+    color: #EAD8CE;
+}
+.copyright {
+    border-top: 1px solid #73505C;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.copyright p {
+    font-size: 13px;
+    color: #EAD8CE;
+}
