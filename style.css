@@ -494,3 +494,535 @@
     font-size: 13px;
     color: #EAD8CE;
 }
+#check,
+.icons,
+.mobileappointment {
+    display: none;
+}
+/* Responsive navbar */
+
+@media (max-width: 1024px) {
+
+    .navbar {
+        position: relative;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .name {
+        font-size: 24px;
+    }
+
+    .subname {
+        font-size: 15px;
+    }
+
+    .icons {
+        display: block;
+        font-size: 26px;
+        color: #601D36;
+        cursor: pointer;
+    }
+
+    #closeicon {
+        display: none;
+    }
+
+    .navbar > .button {
+        display: none;
+    }
+
+    .lists {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #FAF5F0;
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 0;
+        z-index: 100;
+        box-shadow: 0 5px 10px #00000015;
+    }
+
+    .mobileappointment {
+        display: block;
+    }
+
+    .mobileappointment a,
+    .mobileappointment a:hover {
+        color: white;
+    }
+
+    #check:checked ~ .lists {
+        display: flex;
+    }
+
+    #check:checked ~ .icons #menuicon {
+        display: none;
+    }
+
+    #check:checked ~ .icons #closeicon {
+        display: inline-block;
+    }
+}
+/* Responsive hero section - Tablet */
+
+@media (max-width: 1024px) {
+
+    .herosection {
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .herosubname {
+        font-size: 44px;
+    }
+
+    .herosection img {
+        height: 450px;
+    }
+
+    .heropara {
+        font-size: 16px;
+    }
+}
+
+
+/* Responsive hero section - Mobile */
+
+@media (max-width: 768px) {
+
+    .herosection {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .contents {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .heroname {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .herosubname {
+        font-size: 36px;
+    }
+
+    .heropara {
+        font-size: 16px;
+    }
+
+    .herosection img {
+        width: 100%;
+        height: 350px;
+    }
+}
+/* Responsive highlights - Tablet */
+
+@media (max-width: 1024px) {
+
+    .highlights {
+        padding: 30px 5%;
+        gap: 20px;
+    }
+
+    .highlight {
+        gap: 12px;
+    }
+
+    .highlight i {
+        font-size: 28px;
+    }
+
+    .highlight h3 {
+        font-size: 17px;
+    }
+
+    .highlight p {
+        font-size: 13px;
+    }
+}
+
+
+/* Responsive highlights - Mobile */
+
+@media (max-width: 768px) {
+
+    .highlights {
+        flex-direction: column;
+        align-items: center;
+        padding: 35px 5%;
+        gap: 30px;
+    }
+
+    .highlight {
+        width: 100%;
+        max-width: 280px;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+
+    .highlight i {
+        font-size: 30px;
+        width: 40px;
+        flex-shrink: 0;
+        text-align: center;
+    }
+
+    .highlight h3 {
+        font-size: 18px;
+    }
+
+    .highlight p {
+        font-size: 14px;
+    }
+}
+/* Responsive About Us - Tablet */
+
+@media (max-width: 1024px) {
+
+    .aboutsection {
+        gap: 30px;
+        padding: 40px 5%;
+    }
+
+    .aboutsection img {
+        width: 50%;
+        height: 350px;
+    }
+
+    .aboutcontents {
+        width: 45%;
+        gap: 20px;
+    }
+
+    .aboutheading {
+        font-size: 36px;
+    }
+}
+
+
+/* Responsive About Us - Mobile */
+
+@media (max-width: 768px) {
+
+    .aboutsection {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .aboutsection img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .aboutcontents {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .aboutname {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .aboutheading {
+        font-size: 32px;
+    }
+
+    .aboutpara {
+        font-size: 15px;
+    }
+}
+/* Responsive Services - Tablet */
+
+@media (max-width: 1024px) {
+
+    .servicessection {
+        padding: 50px 5%;
+    }
+
+    .serviceheading {
+        font-size: 36px;
+    }
+
+    .services {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .service {
+        padding: 15px;
+    }
+}
+
+
+/* Responsive Services - Mobile */
+
+@media (max-width: 768px) {
+
+    .servicessection {
+        padding: 40px 5%;
+    }
+
+    .servicename {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .serviceheading {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    .services {
+        gap: 25px 15px;
+    }
+
+    .service {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .service i {
+        font-size: 30px;
+    }
+
+    .service h3 {
+        font-size: 18px;
+    }
+
+    .service p {
+        font-size: 13px;
+    }
+}
+/* Responsive Gallery - Tablet */
+
+@media (max-width: 1024px) {
+
+    .gallerysection {
+        padding: 50px 5%;
+    }
+
+    .galleryheading {
+        font-size: 36px;
+    }
+
+    .gallery {
+        grid-template-rows: 160px 160px;
+        gap: 15px;
+    }
+}
+
+
+/* Responsive Gallery - Mobile */
+
+@media (max-width: 768px) {
+
+    .gallerysection {
+        padding: 40px 5%;
+    }
+
+    .galleryname {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .galleryheading {
+        font-size: 30px;
+    }
+
+    .gallerypara {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 180px 180px;
+        gap: 12px;
+    }
+
+    .hair,
+    .facial,
+    .nails,
+    .makeup {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+/* Fix appointment form field sizing */
+
+.appointmentform,
+.appointmentform input,
+.appointmentform select {
+    box-sizing: border-box;
+}
+
+.datetime input {
+    min-width: 0;
+}
+
+
+/* Responsive Appointment - Tablet */
+
+@media (max-width: 1024px) {
+
+    .appointmentsection {
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    .appointmentheading {
+        font-size: 36px;
+    }
+
+    .appointmentform {
+        width: 50%;
+        padding: 25px;
+    }
+
+    .appointmentcontents {
+        gap: 20px;
+    }
+}
+
+
+/* Responsive Appointment - Mobile */
+
+@media (max-width: 768px) {
+
+    .appointmentsection {
+        flex-direction: column;
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .appointmentcontents {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .appointmentname {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .appointmentheading {
+        font-size: 32px;
+    }
+
+    .appointmentpara {
+        font-size: 15px;
+    }
+
+    .openinghours {
+        text-align: left;
+        gap: 15px;
+    }
+
+    .openinghours i {
+        font-size: 28px;
+    }
+
+    .appointmentform {
+        width: 100%;
+        padding: 25px;
+        gap: 15px;
+    }
+
+    .appointmentform h3 {
+        font-size: 24px;
+    }
+
+    .datetime {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .appointmentform input,
+    .appointmentform select {
+        font-size: 16px;
+    }
+}
+/* Responsive Footer - Tablet */
+
+@media (max-width: 1024px) {
+
+    .footercontents {
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .footerbrand h2 {
+        font-size: 28px;
+    }
+
+    .footerbrand p,
+    .footercontact p {
+        font-size: 14px;
+    }
+}
+
+
+/* Responsive Footer - Mobile */
+
+@media (max-width: 768px) {
+
+    .footercontents {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 5%;
+        gap: 35px;
+    }
+
+    .footerbrand h2 {
+        font-size: 28px;
+    }
+
+    .footerbrand h4 {
+        margin-bottom: 15px;
+    }
+
+    .footercontact p {
+        justify-content: center;
+    }
+
+    .socialicons {
+        justify-content: center;
+    }
+
+    .footercontact h3,
+    .footersocial h3 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .copyright {
+        padding: 20px 5%;
+    }
+
+    .copyright p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+}
